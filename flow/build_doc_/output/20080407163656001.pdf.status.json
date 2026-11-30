@@ -6,24 +6,19 @@
     "sha256": "d3c3cdc43e6951104019a9f73c852df5c6e62844a9b7cb9ab7143daa46b884c5"
   },
   "state": {
-    "last_revision": 31,
+    "last_revision": 45,
     "edits_file": "20080407163656001.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
   },
   "status": "done",
   "issues": {
-    "total": 13,
+    "total": 15,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 6,
+        "count": 10,
         "step": "block_check"
-      },
-      "core:scan_table_unstructured": {
-        "severity": "info",
-        "count": 1,
-        "step": "table_check"
       },
       "core:section_inferred": {
         "severity": "info",
@@ -37,7 +32,7 @@
       },
       "core:text_by_ocr": {
         "severity": "info",
-        "count": 3,
+        "count": 2,
         "step": "text"
       }
     }
@@ -102,12 +97,47 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/20080407163656001.pdf.govdoc.json.zst",
-    "sha256": "a1419ad360224a932e1d65b2edd483bbea5e58d72a52a9b96cb0795d9081fbcf",
-    "size": 21812,
-    "revision": 24
+    "sha256": "c2a1cd8fab5502759b137643ef300cd5806284546d1206fbdc91e187ddaf4172",
+    "size": 26262,
+    "revision": 45
   }
 }

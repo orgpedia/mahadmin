@@ -6,46 +6,16 @@
     "sha256": "8a0b99d8a942134b40f7e07a100d1e8ea6716e80da8ee990d532fbd15412145c"
   },
   "state": {
-    "last_revision": 31,
+    "last_revision": 45,
     "edits_file": "20080124170410001.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
   },
   "status": "done",
   "issues": {
-    "total": 21,
+    "total": 1,
     "by_code": {
-      "core:block_unfinished": {
-        "severity": "info",
-        "count": 13,
-        "step": "block_check"
-      },
       "core:role_missing": {
-        "severity": "warning",
-        "count": 1,
-        "step": "role_check"
-      },
-      "core:section_inferred": {
-        "severity": "info",
-        "count": 1,
-        "step": "role_check"
-      },
-      "core:section_missing": {
-        "severity": "warning",
-        "count": 1,
-        "step": "role_check"
-      },
-      "core:text_by_ocr": {
-        "severity": "info",
-        "count": 3,
-        "step": "text"
-      },
-      "core:text_suspect": {
-        "severity": "info",
-        "count": 1,
-        "step": "text_check"
-      },
-      "core:value_missing": {
         "severity": "warning",
         "count": 1,
         "step": "role_check"
@@ -112,12 +82,47 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/20080124170410001.pdf.govdoc.json.zst",
-    "sha256": "1f0a1189aa6add454f5701d7d1861a94d2b2b55844203578a6bf3a0b29acc325",
-    "size": 26894,
-    "revision": 24
+    "sha256": "60f5390e44a96cf97d6f31d690e8eb7ef7a70a891ee36cd7c33d62fe5a98a933",
+    "size": 38165,
+    "revision": 45
   }
 }

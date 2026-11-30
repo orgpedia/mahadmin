@@ -6,20 +6,14 @@
     "sha256": "8628a38b152a07d830784e04beea2855f7ebc449fdaec9fa41aaa13059288ef1"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "20070726135430001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "lines": {
-        "status": "failed",
-        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahadmin/flow/build_doc_/input/pdfs/2007-07/20070726135430001.pdf'",
-        "at": "2026-11-29T20:25:57.310132+00:00"
-      }
-    }
+    "steps": {}
   },
-  "status": "failed",
+  "status": "done",
   "issues": {
-    "total": 17,
+    "total": 18,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
@@ -35,6 +29,11 @@
         "severity": "info",
         "count": 3,
         "step": "block_check"
+      },
+      "core:table_rows_missing": {
+        "severity": "warning",
+        "count": 1,
+        "step": "table_check"
       },
       "core:text_by_ocr": {
         "severity": "info",
@@ -57,22 +56,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -82,7 +81,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "7df60944d936a871"
+      "config_hash": "24e1164586ff105b"
     },
     "lists": {
       "task": "list_finder",
@@ -103,16 +102,37 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/20070726135430001.pdf.govdoc.json.zst",
-    "sha256": "22684c9f511ee143834b9e36e39b6ec1e5d9875d169469463c74a4c552185d89",
-    "size": 25542,
-    "revision": 14
-  },
-  "problem": {
-    "step": "lines",
-    "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahadmin/flow/build_doc_/input/pdfs/2007-07/20070726135430001.pdf'"
+    "sha256": "dee2542bfd3d57800bcc8469bffc41589d46dabb90c07aa69b2bc4c85e48e059",
+    "size": 31932,
+    "revision": 31
   }
 }

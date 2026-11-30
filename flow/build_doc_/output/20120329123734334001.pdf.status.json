@@ -6,29 +6,24 @@
     "sha256": "e86dfac4b2afedb5ce27d05f57893d4443da5936dab358dcb56d63f123b35cb5"
   },
   "state": {
-    "last_revision": 32,
+    "last_revision": 49,
     "edits_file": "20120329123734334001.pdf.edits.yml",
     "steps": {},
     "edits_hash": ""
   },
   "status": "done",
   "issues": {
-    "total": 6,
+    "total": 8,
     "by_code": {
+      "core:block_unfinished": {
+        "severity": "info",
+        "count": 4,
+        "step": "block_check"
+      },
       "core:role_missing": {
         "severity": "warning",
         "count": 2,
         "step": "role_check"
-      },
-      "core:table_review": {
-        "severity": "info",
-        "count": 1,
-        "step": "block_check"
-      },
-      "core:table_rows_missing": {
-        "severity": "warning",
-        "count": 1,
-        "step": "table_check"
       },
       "core:text_by_ocr": {
         "severity": "info",
@@ -97,12 +92,47 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/20120329123734334001.pdf.govdoc.json.zst",
-    "sha256": "1197d1f84530339336ea5faa0710c2b3f7361f45593f0a50f0c874ea32484324",
-    "size": 21175,
-    "revision": 25
+    "sha256": "448b788d56823a235287a2937b70efa4068955ce04eb83273e14cce38d34069c",
+    "size": 25313,
+    "revision": 49
   }
 }

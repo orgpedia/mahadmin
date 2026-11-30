@@ -6,23 +6,23 @@
     "sha256": "d4f426f8d1e0d63d23d091a36e0f5e418585b559ae9a0f66374cb10ceae0bac6"
   },
   "state": {
-    "last_revision": 31,
+    "last_revision": 45,
     "edits_file": "20080429160348001.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
   },
   "status": "done",
   "issues": {
-    "total": 19,
+    "total": 16,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 12,
+        "count": 8,
         "step": "block_check"
       },
       "core:role_missing": {
         "severity": "warning",
-        "count": 3,
+        "count": 5,
         "step": "role_check"
       },
       "core:section_missing": {
@@ -30,14 +30,9 @@
         "count": 1,
         "step": "role_check"
       },
-      "core:text_by_ocr": {
-        "severity": "info",
-        "count": 2,
-        "step": "text"
-      },
       "core:text_suspect": {
-        "severity": "info",
-        "count": 1,
+        "severity": "warning",
+        "count": 2,
         "step": "text_check"
       }
     }
@@ -102,12 +97,47 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/20080429160348001.pdf.govdoc.json.zst",
-    "sha256": "42b49c6aab388cbc7e5052ddaf00e71fd51cbda0dd9bc80558e73a92672aaec2",
-    "size": 33038,
-    "revision": 24
+    "sha256": "73e8d694d3ad628efaeb9ed166304c1dff341dc3a6bd4a5c4ba0c165fb1a487d",
+    "size": 29216,
+    "revision": 45
   }
 }

@@ -6,14 +6,19 @@
     "sha256": "6618f30bd3f9324a7ecd8e4930c49dd2f69ec26d4f032072a7fe9cc8532e07cd"
   },
   "state": {
-    "last_revision": 6,
+    "last_revision": 7,
     "edits_file": "20110820173217001.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
       "text": {
         "status": "failed",
-        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahadmin/flow/build_doc_/input/pdfs/2011-08/20110820173217001.pdf'",
-        "at": "2026-11-29T19:53:18.928578+00:00"
+        "reason": "PdfiumError: Failed to load document (PDFium: Data format error).",
+        "at": "2026-11-30T11:30:33.291843+00:00"
+      },
+      "shapes": {
+        "status": "failed",
+        "reason": "PdfiumError: Failed to load document (PDFium: Data format error).",
+        "at": "2026-11-30T13:04:40.368013+00:00"
       }
     }
   },
@@ -22,15 +27,46 @@
     "total": 0,
     "by_code": {}
   },
-  "versions": {},
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "497851928305ad7c"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "text_check": {
+      "task": "deva_check",
+      "version": "2",
+      "config_hash": "9a1b77773d6e120b"
+    }
+  },
   "output": {
     "path": "../../export/build_doc_/20110820173217001.pdf.govdoc.json.zst",
-    "sha256": "808463b5e1ead47ef059d5983c260d249de2247b4250370ea2c8079888b049ee",
-    "size": 357,
-    "revision": 1
+    "sha256": "d169e2fddee332616ff8a5fe4553d4e2e744fcb84175d65ec274a3be40d185c7",
+    "size": 1306,
+    "revision": 7
   },
   "problem": {
     "step": "text",
-    "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahadmin/flow/build_doc_/input/pdfs/2011-08/20110820173217001.pdf'"
+    "reason": "PdfiumError: Failed to load document (PDFium: Data format error)."
   }
 }
